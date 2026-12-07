@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Luma's Lantern — a point-and-click tale</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #10131f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #stage { position: relative; width: min(1280px, 100vw); aspect-ratio: 1280 / 720; }
+  canvas { display: block; width: 100%; height: 100%; background: #1a2340; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <noscript><p style="color:#f2ead8;font:16px system-ui,sans-serif;padding:20px">Luma&rsquo;s Lantern needs JavaScript to play.</p></noscript>
+</div>
+<script src="src/config.js"></script>
+<script src="src/state.js"></script>
+<script src="src/dialogue.js"></script>
+<script src="src/puzzles.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/art.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
